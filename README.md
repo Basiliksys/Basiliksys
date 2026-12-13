@@ -37,11 +37,6 @@
       Live voice &amp; constructed-language generator for tabletop and RPG sessions.<br /><br />
       <code>JavaScript</code> · <code>Web Audio</code>
     </td>
-    <td width="33%" valign="top">
-      <strong><a href="https://github.com/Basiliksys/LabHelper">LabHelper</a></strong><br /><br />
-      Real-time stealth AI copilot for lab defenses &amp; interviews on Windows.<br /><br />
-      <code>Python</code> · <code>PyQt5</code> · <code>Gemini Live</code>
-    </td>
   </tr>
 </table>
 
