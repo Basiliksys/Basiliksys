@@ -37,6 +37,11 @@
       Live voice &amp; constructed-language generator for tabletop and RPG sessions.<br /><br />
       <code>JavaScript</code> · <code>Web Audio</code>
     </td>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/Basiliksys/lineage-kit">lineage-kit</a></strong><br /><br />
+      Evidence-first AI genealogy workspace with GEDCOM 5.5.1, lossless staging, offline HTML tree, and local MCP tools.<br /><br />
+      <code>Python</code> · <code>GEDCOM</code> · <code>MCP</code>
+    </td>
   </tr>
 </table>
 
